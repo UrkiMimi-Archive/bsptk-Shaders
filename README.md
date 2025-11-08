@@ -13,7 +13,9 @@ Some shaders like the ParameticBox shader are omitted since they are decompiled 
 # Demo
 <img width="1576" height="885" alt="Screenshot 2025-07-23 193006" src="https://github.com/user-attachments/assets/b1e98b8b-cb34-4adb-b88c-b6ce27785978" />
 
-
+# Project Tree
+- Modified: Shaders modified from the decompiled AS code.
+- Custom: Shaders I recreated from scratch using the AmplifyShaderEditor
 
 # Credits
 - [QosmeticsUnityProject](https://github.com/Qosmetics/UnityProject) for slice.cginc
