@@ -20,3 +20,4 @@ Some shaders like the ParameticBox shader are omitted since they are decompiled 
 # Credits
 - [QosmeticsUnityProject](https://github.com/Qosmetics/UnityProject) for slice.cginc
 - [BeatSaberShaderTools](https://github.com/whatdahopper/BeatSaberShaderTools) for Bloomfog.cginc
+- [AmplifyShaderEditor](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570) for the node-based shader editor used for the `Custom` shaders.
