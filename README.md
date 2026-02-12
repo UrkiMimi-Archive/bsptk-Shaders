@@ -1,7 +1,7 @@
 # bsptk-Shaders
 
 ## THESE MAY NOT WORK ON VIVIFY MAPS
-Shaders that I've made for BSPTK. The majority of them were made with Amplify and may contain some internal shader keywords from the project (Ex. `QUEST_CUTOUT`). 
+Shaders that I've made for BSPTK (Beat Saber Porting Torture Kit). The majority of them were made with Amplify and may contain some internal shader keywords from the project (Ex. `QUEST_CUTOUT`). 
 
 **You can use these shaders with custom models [Ex. Vivify maps, Custom Sabers] though be warned you may run into some problems due to the Beat Saber's modern bloomfog implementation not defining gamma correction. There is some stereo fixing but it doesn't work when tested with 1.39.1.**
 
