@@ -1,5 +1,8 @@
 # bsptk-Shaders
 
+## Update [12/21/26]
+I have archived the repository as the project this originated from has since been abandoned. It is very unlikely if I'll return to this project (the Beat Saber version base is now 8 years old now).
+
 ## THESE MAY NOT WORK ON VIVIFY MAPS
 Shaders that I've made for BSPTK (Beat Saber Porting Torture Kit). The majority of them were made with Amplify and may contain some internal shader keywords from the project (Ex. `QUEST_CUTOUT`). 
 
